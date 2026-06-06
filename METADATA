@@ -1,11 +1,12 @@
 name: "stressapptest"
 description: "Stressful Application Test - userspace memory and IO test"
 third_party {
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/stressapptest/stressapptest.git"
+    version: "fb72e5e5f0879231f38e0e826a98a6ca2d1ca38e"
+    closest_version: "v1.0.9"
   }
-  version: "v1.0.9"
   license_type: NOTICE
   last_upgrade_date {
     year: 2020
